@@ -1,0 +1,4 @@
+repository "Mecanica2D/Mecanica2D@4673318138739@cloud"
+  path "/"
+    br "/main"
+    co "/main"
